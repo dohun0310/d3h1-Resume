@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
-import { Mail, Globe, FileText, type LucideIcon } from "lucide-react";
+import { Mail, Globe, FileText, ShieldCheck, type LucideIcon } from "lucide-react";
 import GithubIcon from "@/components/icons/github-icon";
 import { formatPeriodAndRole } from "@/lib/utils/period";
 import type { Resume, Skill } from "@/lib/types/resume";
@@ -26,11 +26,12 @@ export default function CompactResume({ resume }: { resume: Resume }) {
   const featured = projects.filter((project) => project.featured);
   const others = projects.filter((project) => !project.featured);
   const groupedSkills = Object.groupBy(skills, (skill) => skill.category);
-  const contacts: { label: string; value: string; href: string; icon: LucideIcon | typeof GithubIcon; external: boolean }[] = [
+  const contacts: { label: string; value: string; href?: string; icon: LucideIcon | typeof GithubIcon; external: boolean }[] = [
     { label: "이메일", value: profile.email, href: `mailto:${profile.email}`, icon: Mail, external: false },
     { label: "깃허브", value: profile.github, href: profile.github, icon: GithubIcon, external: true },
     { label: "블로그", value: profile.blog, href: profile.blog, icon: Globe, external: true },
     { label: "이력서", value: profile.website, href: profile.website, icon: FileText, external: true },
+    { label: "병역", value: profile.military, icon: ShieldCheck, external: false },
   ];
 
   return (
@@ -47,13 +48,17 @@ export default function CompactResume({ resume }: { resume: Resume }) {
                   <span>{label}</span>
                 </dt>
                 <dd>
-                  <a
-                    href={href}
-                    className={external ? "text-purple-700" : "text-gray-800"}
-                    {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                  >
-                    {value}
-                  </a>
+                  {href ? (
+                    <a
+                      href={href}
+                      className={external ? "text-purple-700" : "text-gray-800"}
+                      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    >
+                      {value}
+                    </a>
+                  ) : (
+                    <span className="text-gray-800">{value}</span>
+                  )}
                 </dd>
               </div>
             ))}

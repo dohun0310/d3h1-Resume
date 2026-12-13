@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, Globe, FileText, ArrowUpRight } from "lucide-react";
+import { Mail, Globe, FileText, ArrowUpRight, ShieldCheck } from "lucide-react";
 import Badge from "@/components/ui/badge";
 import GithubIcon from "@/components/icons/github-icon";
 import type { Profile as ProfileType } from "@/lib/types/resume";
@@ -60,6 +60,12 @@ export default function Profile({ profile }: { profile: ProfileType }) {
                 <ArrowUpRight size={12} className="stroke-purple-300 inline-block ml-1" aria-hidden="true" />
               </Link>
             </dd>
+
+            <dt className="flex items-center gap-2 whitespace-nowrap text-gray-700 dark:text-gray-400">
+              <ShieldCheck size={16} className="shrink-0" aria-hidden="true" />
+              <span>병역</span>
+            </dt>
+            <dd className="min-w-0">{profile.military}</dd>
           </dl>
         </div>
 
