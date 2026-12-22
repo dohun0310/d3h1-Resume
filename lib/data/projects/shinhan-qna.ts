@@ -140,13 +140,13 @@ export const shinhanQnaProject: Project = {
     },
     {
       src: "/projects/shinhan-qna/screenshot-2.png",
-      alt: "학생용 프로젝트 모집 작성 화면",
-      caption: "학생용 프로젝트 모집 작성 화면",
+      alt: "학생용 프로젝트 모집 게시글 화면",
+      caption: "학생용 프로젝트 모집 게시글 화면",
     },
     {
       src: "/projects/shinhan-qna/screenshot-3.png",
-      alt: "학생용 스터디 모집 게시글 화면",
-      caption: "학생용 스터디 모집 게시글 화면",
+      alt: "학생용 스터디 모집 작성 화면",
+      caption: "학생용 스터디 모집 작성 화면",
     },
     {
       src: "/projects/shinhan-qna/screenshot-4.png",
