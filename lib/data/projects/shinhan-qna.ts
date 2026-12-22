@@ -155,13 +155,13 @@ export const shinhanQnaProject: Project = {
     },
     {
       src: "/projects/shinhan-qna/screenshot-5.png",
-      alt: "관리자용 신고 관리 화면",
-      caption: "관리자용 신고 관리 화면",
+      alt: "관리자용 게시글 신고 관리 화면",
+      caption: "관리자용 게시글 신고 관리 화면",
     },
     {
       src: "/projects/shinhan-qna/screenshot-6.png",
-      alt: "관리자용 게시글 관리 화면",
-      caption: "관리자용 게시글 관리 화면",
+      alt: "관리자용 댓글 신고 관리 화면",
+      caption: "관리자용 댓글 신고 관리 화면",
     },
   ],
 
