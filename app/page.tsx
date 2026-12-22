@@ -17,12 +17,12 @@ export default function Home() {
 
   return (
     <PageShell>
-      <div className="print-hidden fixed right-4 top-4 z-50 flex gap-2">
+      <nav aria-label="페이지 메뉴" className="print-hidden fixed right-4 top-4 z-50 flex gap-2">
         <Link href="/projects/print" className={buttonClassName("ghost", "shadow-lg")}>
           프로젝트 PDF
         </Link>
         <PrintButton />
-      </div>
+      </nav>
       <main className="mx-auto w-full max-w-5xl px-4 py-16 sm:px-6 lg:py-24 print:hidden">
         <div className="resume-grid grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-12">
           <Card className="md:col-span-2 lg:col-span-12">
