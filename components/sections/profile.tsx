@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, Globe, FileText, ArrowUpRight, ShieldCheck } from "lucide-react";
-import Badge from "@/components/ui/badge";
+import { Badge } from "@dohun0310/components/badge";
 import GithubIcon from "@/components/icons/github-icon";
 import type { Profile as ProfileType } from "@/lib/types/resume";
 
@@ -9,7 +9,7 @@ export default function Profile({ profile }: { profile: ProfileType }) {
 
   return (
     <div className="w-full flex flex-col gap-4">
-      <Badge variant="accent">{profile.title}</Badge>
+      <Badge variant="accent" className="border-0 px-4 py-1 text-sm font-normal whitespace-normal overflow-visible">{profile.title}</Badge>
 
       <div className="flex flex-col-reverse gap-4 sm:flex-row sm:justify-between sm:items-start">
         <div className="flex min-w-0 flex-col gap-2">

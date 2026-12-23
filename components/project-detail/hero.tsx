@@ -1,4 +1,4 @@
-import Badge from "@/components/ui/badge";
+import { Badge } from "@dohun0310/components/badge";
 import { Button } from "@dohun0310/components/button";
 import { formatPeriodAndRole } from "@/lib/utils/period";
 import type { ProjectPeriod, ProjectLink } from "@/lib/types/resume";
@@ -29,7 +29,7 @@ export default function Hero({
         <ul className="flex flex-wrap gap-2">
           {stack.map((tech) => (
             <li key={tech}>
-              <Badge>{tech}</Badge>
+              <Badge variant="secondary" className="border-0 px-4 py-1 text-sm font-normal whitespace-normal overflow-visible">{tech}</Badge>
             </li>
           ))}
         </ul>

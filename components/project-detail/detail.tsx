@@ -3,7 +3,7 @@ import Hero from "@/components/project-detail/hero";
 import Section from "@/components/project-detail/section";
 import ScreenshotGrid from "@/components/project-detail/screenshot-grid";
 import BulletList from "@/components/project-detail/bullet-list";
-import Card from "@/components/ui/card";
+import { Card } from "@dohun0310/components/card";
 
 export default function Detail({
   project,
@@ -77,7 +77,7 @@ export default function Detail({
           <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {works.map((work) => (
               <li key={work.title}>
-                <Card className="flex h-full flex-col gap-2">
+                <Card className="h-full gap-2 p-6">
                   <h3 className="font-semibold text-gray-800 dark:text-gray-200">{work.title}</h3>
                   <p className="text-sm text-gray-700 dark:text-gray-300">{work.description}</p>
                 </Card>
@@ -98,7 +98,7 @@ export default function Detail({
           <ul className="flex flex-col gap-4">
             {challenges.map((challenge) => (
               <li key={challenge.title}>
-                <Card className="flex flex-col gap-3">
+                <Card className="gap-3 p-6">
                   <h3 className="font-semibold text-gray-800 dark:text-gray-200">{challenge.title}</h3>
 
                   <div className="flex flex-col gap-1">
