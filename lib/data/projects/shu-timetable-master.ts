@@ -6,7 +6,7 @@ export const shuTimetableMasterProject: Project = {
 
   period: {
     start: "2026.07",
-    end: "2026.09",
+    ongoing: true,
   },
 
   summary:
