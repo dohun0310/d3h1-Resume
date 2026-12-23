@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Badge } from "@dohun0310/components/badge";
-import { cn } from "@/lib/utils/cn";
+import { cn } from "cn";
 import { formatPeriodAndRole } from "@/lib/utils/period";
 import type { Project } from "@/lib/types/resume";
 

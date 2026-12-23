@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { cn } from "@/lib/utils/cn";
+import { cn } from "cn";
 
 export default function BackLink({ className }: { className?: string }) {
   return (
