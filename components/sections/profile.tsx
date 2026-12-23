@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Mail, Globe, FileText, ArrowUpRight, ShieldCheck } from "lucide-react";
 import { Badge } from "@dohun0310/components/badge";
-import GithubIcon from "@/components/icons/github-icon";
+import { Icon } from "@dohun0310/components/icon";
 import type { Profile as ProfileType } from "@/lib/types/resume";
 
 export default function Profile({ profile }: { profile: ProfileType }) {
@@ -29,7 +29,7 @@ export default function Profile({ profile }: { profile: ProfileType }) {
             </dd>
 
             <dt className="flex items-center gap-2 whitespace-nowrap text-gray-700 dark:text-gray-400">
-              <GithubIcon className="shrink-0" />
+              <Icon name="github" className="size-4 shrink-0" />
               <span>깃허브</span>
             </dt>
             <dd className="min-w-0 break-all text-purple-600 hover:underline dark:text-purple-300">
