@@ -3,10 +3,16 @@ import localFont from "next/font/local";
 import { resume } from "@/lib/data/resume";
 import "./globals.css";
 
+// 가변 폰트는 Chromium이 PDF에 Type3 글꼴로 넣어 용량이 커지므로, 사용하는 굵기의 정적 부분 집합 폰트를 쓴다.
+// 부분 집합에 없는 글자는 대체 글꼴로 표시되므로 내용에 새 글자를 넣으면 포함 여부를 확인해야 한다.
 const pretendard = localFont({
-  src: "../node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2",
+  src: [
+    { path: "../node_modules/pretendard/dist/web/static/woff2-subset/Pretendard-Regular.subset.woff2", weight: "400" },
+    { path: "../node_modules/pretendard/dist/web/static/woff2-subset/Pretendard-Medium.subset.woff2", weight: "500" },
+    { path: "../node_modules/pretendard/dist/web/static/woff2-subset/Pretendard-SemiBold.subset.woff2", weight: "600" },
+    { path: "../node_modules/pretendard/dist/web/static/woff2-subset/Pretendard-Bold.subset.woff2", weight: "700" },
+  ],
   display: "swap",
-  weight: "45 920",
   variable: "--font-pretendard",
 })
 

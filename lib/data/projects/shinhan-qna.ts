@@ -140,13 +140,13 @@ export const shinhanQnaProject: Project = {
     },
     {
       src: "/projects/shinhan-qna/screenshot-2.png",
-      alt: "학생용 프로젝트 모집 작성 화면",
-      caption: "학생용 프로젝트 모집 작성 화면",
+      alt: "학생용 프로젝트 모집 게시글 화면",
+      caption: "학생용 프로젝트 모집 게시글 화면",
     },
     {
       src: "/projects/shinhan-qna/screenshot-3.png",
-      alt: "학생용 스터디 모집 게시글 화면",
-      caption: "학생용 스터디 모집 게시글 화면",
+      alt: "학생용 스터디 모집 작성 화면",
+      caption: "학생용 스터디 모집 작성 화면",
     },
     {
       src: "/projects/shinhan-qna/screenshot-4.png",
@@ -155,13 +155,13 @@ export const shinhanQnaProject: Project = {
     },
     {
       src: "/projects/shinhan-qna/screenshot-5.png",
-      alt: "관리자용 신고 관리 화면",
-      caption: "관리자용 신고 관리 화면",
+      alt: "관리자용 게시글 신고 관리 화면",
+      caption: "관리자용 게시글 신고 관리 화면",
     },
     {
       src: "/projects/shinhan-qna/screenshot-6.png",
-      alt: "관리자용 게시글 관리 화면",
-      caption: "관리자용 게시글 관리 화면",
+      alt: "관리자용 댓글 신고 관리 화면",
+      caption: "관리자용 댓글 신고 관리 화면",
     },
   ],
 

@@ -1,5 +1,5 @@
 import { CodeXml, SquareCode, ToolCase, type LucideIcon } from "lucide-react";
-import Badge from "@/components/ui/badge";
+import { Badge } from "@dohun0310/components/badge";
 import type { Skill } from "@/lib/types/resume";
 
 const SKILL_CATEGORIES = [
@@ -32,7 +32,7 @@ export default function Skills({ skills }: { skills: Skill[] }) {
               <ul className="flex flex-wrap gap-2">
                 {categorySkills.map((skill) => (
                   <li key={skill.name}>
-                    <Badge>{skill.name}</Badge>
+                    <Badge variant="secondary" className="border-0 px-4 py-1 text-sm font-normal whitespace-normal overflow-visible">{skill.name}</Badge>
                   </li>
                 ))}
               </ul>

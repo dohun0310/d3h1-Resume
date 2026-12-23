@@ -1,5 +1,5 @@
-import Badge from "@/components/ui/badge";
-import { buttonClassName } from "@/components/ui/button";
+import { Badge } from "@dohun0310/components/badge";
+import { Button } from "@dohun0310/components/button";
 import { formatPeriodAndRole } from "@/lib/utils/period";
 import type { ProjectPeriod, ProjectLink } from "@/lib/types/resume";
 
@@ -29,7 +29,7 @@ export default function Hero({
         <ul className="flex flex-wrap gap-2">
           {stack.map((tech) => (
             <li key={tech}>
-              <Badge>{tech}</Badge>
+              <Badge variant="secondary" className="border-0 px-4 py-1 text-sm font-normal whitespace-normal overflow-visible">{tech}</Badge>
             </li>
           ))}
         </ul>
@@ -38,15 +38,11 @@ export default function Hero({
       {links && links.length > 0 ? (
         <div className="flex flex-wrap gap-2">
           {links.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={buttonClassName("solid")}
-            >
-              {link.label}
-            </a>
+            <Button key={link.href} asChild className="h-auto rounded-lg bg-gray-900 text-white transition-colors hover:bg-gray-800 focus-visible:ring-2 focus-visible:ring-ring dark:bg-white dark:text-gray-900 dark:hover:bg-gray-100">
+              <a href={link.href} target="_blank" rel="noopener noreferrer">
+                {link.label}
+              </a>
+            </Button>
           ))}
         </div>
       ) : null}

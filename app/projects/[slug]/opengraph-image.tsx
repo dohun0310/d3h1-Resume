@@ -6,6 +6,7 @@ import { formatPeriod } from "@/lib/utils/period";
 export const size = ogSize;
 export const contentType = ogContentType;
 export const alt = "프로젝트 상세";
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return getProjectSlugs().map((slug) => ({ slug }));

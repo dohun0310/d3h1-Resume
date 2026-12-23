@@ -152,13 +152,13 @@ export const blogProject: Project = {
     },
     {
       src: "/projects/blog/screenshot-2.png",
-      alt: "게시글 화면",
-      caption: "게시글 화면",
+      alt: "검색 결과 화면",
+      caption: "검색 결과 화면",
     },
     {
       src: "/projects/blog/screenshot-3.png",
-      alt: "검색 결과 화면",
-      caption: "검색 결과 화면",
+      alt: "게시글 화면",
+      caption: "게시글 화면",
     },
   ],
 

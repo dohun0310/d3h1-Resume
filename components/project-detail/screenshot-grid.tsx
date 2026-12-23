@@ -17,7 +17,8 @@ export default function ScreenshotGrid({
           <div className="relative aspect-video w-full overflow-hidden rounded-lg border border-gray-100 bg-gray-100 dark:border-gray-800 dark:bg-gray-800">
             <Image
               src={shot.src}
-              alt={shot.alt}
+              // 캡션이 대체 텍스트와 같으면 스크린 리더가 같은 문장을 두 번 읽으므로 이미지는 빈 alt로 둔다.
+              alt={shot.caption === shot.alt ? "" : shot.alt}
               fill
               loading={eager ? "eager" : "lazy"}
               className="object-cover"
