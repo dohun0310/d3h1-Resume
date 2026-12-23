@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import Badge from "@/components/ui/badge";
-import { cn } from "@/lib/utils/cn";
+import { Badge } from "@dohun0310/components/badge";
+import { cn } from "cn";
 import { formatPeriodAndRole } from "@/lib/utils/period";
 import type { Project } from "@/lib/types/resume";
 
@@ -40,7 +40,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           <ul className="mt-auto flex flex-wrap gap-2 pt-2">
             {project.stack.map((tech) => (
               <li key={tech}>
-                <Badge>{tech}</Badge>
+                <Badge variant="secondary" className="border-0 px-4 py-1 text-sm font-normal whitespace-normal overflow-visible">{tech}</Badge>
               </li>
             ))}
           </ul>
