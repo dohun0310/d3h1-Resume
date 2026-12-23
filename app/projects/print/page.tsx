@@ -15,12 +15,12 @@ export default function ProjectsPrintPage() {
 
   return (
     <PageShell>
-      <div className="print-hidden fixed right-4 top-4 z-50 flex gap-2">
+      <nav aria-label="페이지 메뉴" className="print-hidden fixed right-4 top-4 z-50 flex gap-2">
         <Link href="/" className={buttonClassName("ghost", "shadow-lg")}>
           메인으로
         </Link>
         <PrintButton />
-      </div>
+      </nav>
 
       <main className="mx-auto flex w-full max-w-3xl flex-col gap-16 px-4 py-16 sm:px-6 lg:py-24">
         {projects.map((project) => (
