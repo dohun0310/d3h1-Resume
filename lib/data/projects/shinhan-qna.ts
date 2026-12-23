@@ -135,8 +135,8 @@ export const shinhanQnaProject: Project = {
   screenshots: [
     {
       src: "/projects/shinhan-qna/screenshot-1.png",
-      alt: "학생용 로그인 전 화면",
-      caption: "학생용 로그인 전 화면",
+      alt: "학생용 자유게시판 목록 화면",
+      caption: "학생용 자유게시판 목록 화면",
     },
     {
       src: "/projects/shinhan-qna/screenshot-2.png",
