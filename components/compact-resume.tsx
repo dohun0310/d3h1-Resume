@@ -35,7 +35,7 @@ export default function CompactResume({ resume }: { resume: Resume }) {
   ];
 
   return (
-    <div className="hidden flex-col gap-5 px-12 py-10 text-sm text-gray-800 box-decoration-clone print:flex">
+    <div className="hidden flex-col gap-5 px-12 py-10 text-sm text-gray-800 break-keep box-decoration-clone print:flex">
       <header className="flex items-start justify-between gap-6">
         <div className="flex flex-col gap-1">
           <p className="font-semibold text-purple-700">{profile.title}</p>
