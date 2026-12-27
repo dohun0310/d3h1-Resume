@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <PageShell>
       <nav aria-label="페이지 메뉴" className="print-hidden fixed right-4 top-4 z-50 flex gap-2">
-        <Button asChild variant="ghost" className="h-auto rounded-lg text-gray-700 shadow-lg transition-colors hover:text-gray-700 focus-visible:ring-2 focus-visible:ring-ring dark:text-gray-300 dark:hover:text-gray-300">
+        <Button asChild variant="ghost" className="h-auto rounded-lg border border-gray-200 bg-white text-gray-700 shadow-lg transition-colors hover:bg-gray-100 hover:text-gray-700 focus-visible:ring-2 focus-visible:ring-ring dark:border-gray-700 dark:bg-gray-900 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-gray-300">
           <Link href="/projects/print">프로젝트 PDF</Link>
         </Button>
         <PrintButton />
