@@ -45,7 +45,7 @@ export function OgCard({
       }}
     >
       {eyebrow ? (
-        <div style={{ display: "flex", fontSize: 36, color: "#A97FFF", marginBottom: 24 }}>
+        <div style={{ display: "flex", fontSize: 36, color: "#AB89DD", marginBottom: 24 }}>
           {eyebrow}
         </div>
       ) : null}
