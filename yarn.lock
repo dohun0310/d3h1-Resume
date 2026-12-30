@@ -246,9 +246,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@dohun0310/components@npm:^0.3.0":
-  version: 0.3.0
-  resolution: "@dohun0310/components@npm:0.3.0"
+"@dohun0310/components@npm:^0.4.0":
+  version: 0.4.0
+  resolution: "@dohun0310/components@npm:0.4.0"
   dependencies:
     "@base-ui/react": "npm:^1.10.0"
     "@shadcn/react": "npm:^0.3.1"
@@ -277,7 +277,7 @@ __metadata:
       optional: true
     sonner:
       optional: true
-  checksum: 10c0/8a74fd5f75efa2551dd7bb67a857d53b0ab0980e13f11e25a99fa7fe59e64ed22d540fe64e742cc0a984fa10c81ace8a80ca5758f1be3e7f1395c42d3ebdc79f
+  checksum: 10c0/5c67b87e7c34aaa770f996c6d477f83ae8ceac989152b03721cd72e66f0afa0ffaec59911ceeaa5c31aeba740eea6b87a79d1ac1e3cfda02494b75cad89528a3
   languageName: node
   linkType: hard
 
@@ -3282,7 +3282,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "d3h1-resume@workspace:."
   dependencies:
-    "@dohun0310/components": "npm:^0.3.0"
+    "@dohun0310/components": "npm:^0.4.0"
     "@tailwindcss/postcss": "npm:^4"
     "@types/node": "npm:^26"
     "@types/react": "npm:19.3.3"
