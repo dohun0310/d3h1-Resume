@@ -24,7 +24,7 @@ export default function Experiences({ experience }: { experience: Experience[] }
             {exp.period}
           </p>
 
-          <ul className="list-disc list-inside text-base">
+          <ul className="list-disc pl-5 text-base">
             {exp.bullets.map((bullet) => (
               <li key={bullet}>{bullet}</li>
             ))}
