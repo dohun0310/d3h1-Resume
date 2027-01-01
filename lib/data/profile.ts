@@ -2,7 +2,7 @@ import type { Profile } from "@/lib/types/resume";
 
 export const profile: Profile = {
   name: "김도훈",
-  email: "dohun0310@naver.com",
+  email: "d3h1@d3h1.com",
   github: "https://github.com/dohun0310",
   blog: "https://blog.d3h1.com",
   website: "https://resume.d3h1.com",
